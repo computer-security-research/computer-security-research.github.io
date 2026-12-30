@@ -51,6 +51,7 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: org-ai-assisted/computer-security-research-source
+          ref: ai
           path: source
           persist-credentials: false
 
@@ -58,6 +59,7 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: org-ai-assisted/journal-maker
+          ref: ai
           path: journal-maker
           persist-credentials: false
 
@@ -65,6 +67,7 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: org-ai-assisted/dist-ai
+          ref: ai
           path: dist-ai
           persist-credentials: false
 
